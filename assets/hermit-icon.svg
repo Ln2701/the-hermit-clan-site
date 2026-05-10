@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Purple Hermit eye icon">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="58%">
+      <stop offset="0%" stop-color="#b992ff"/>
+      <stop offset="46%" stop-color="#7440d8"/>
+      <stop offset="100%" stop-color="#2c146d"/>
+    </radialGradient>
+    <linearGradient id="shine" x1="44" x2="214" y1="36" y2="220">
+      <stop offset="0%" stop-color="#e8d8ff"/>
+      <stop offset="100%" stop-color="#8053ff"/>
+    </linearGradient>
+  </defs>
+  <circle cx="128" cy="128" r="122" fill="#180b42"/>
+  <circle cx="128" cy="128" r="112" fill="url(#bg)"/>
+  <circle cx="128" cy="128" r="98" fill="none" stroke="#caaaff" stroke-width="8" opacity=".36"/>
+  <path
+    fill="#efe5ff"
+    d="M128 54 151 96 201 79 184 128 201 177 151 160 128 202 105 160 55 177 72 128 55 79 105 96z"
+  />
+  <path
+    fill="#3d1a87"
+    d="M128 76 144 106 179 94 167 128 179 162 144 150 128 180 112 150 77 162 89 128 77 94 112 106z"
+  />
+  <path
+    fill="#f8edff"
+    d="M45 128c22-29 50-43 83-43s61 14 83 43c-22 29-50 43-83 43s-61-14-83-43z"
+  />
+  <path
+    fill="#24105c"
+    d="M64 128c19-17 40-25 64-25s45 8 64 25c-19 17-40 25-64 25s-45-8-64-25z"
+    opacity=".88"
+  />
+  <circle cx="128" cy="128" r="34" fill="url(#shine)"/>
+  <path
+    fill="none"
+    stroke="#3b1689"
+    stroke-linecap="round"
+    stroke-width="9"
+    d="M134 106c-18 0-30 17-22 32 8 16 33 14 36-4 2-10-6-18-16-16"
+  />
+  <circle cx="128" cy="128" r="116" fill="none" stroke="#5c32c6" stroke-width="9"/>
+</svg>
